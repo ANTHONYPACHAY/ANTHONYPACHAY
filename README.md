@@ -130,6 +130,17 @@ También aporto desde la forma de trabajo: liderazgo técnico, colaboración con
 - `AGSALUD S.A.S.` - Técnico de Desarrollo de Software
 - `UTEQ` - Desarrollo de BioForest, Xiloteca y administración de servidores institucionales
 
+## Certificaciones destacadas
+
+<p>
+  <a href="https://www.credly.com/badges/f93fc322-d44c-411a-923f-75ccbadef586" target="_blank">
+    <img src="https://img.shields.io/badge/Credly-Azure_Fundamentals-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Certified: Azure Fundamentals" />
+  </a>
+  <a href="https://www.credly.com/badges/7674f343-6adb-450a-9e2c-070d58aa1366" target="_blank">
+    <img src="https://img.shields.io/badge/Credly-AWS_Cloud_Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Academy Graduate - Cloud Foundations" />
+  </a>
+</p>
+
 <!--
 ## Proyectos destacados
 
